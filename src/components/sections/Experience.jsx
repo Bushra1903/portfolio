@@ -89,7 +89,7 @@ const allExperiences = [
   },
   {
     title: "Data Analyst",
-    company_name: "Independent",
+    company_name: "Freelance",
     date: "July 2025 – Feb 2026",
     accent: "#f472b6",
     accentMid: "#fbcfe8",

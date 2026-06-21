@@ -54,7 +54,7 @@ export const experiences = [
   },
   {
     title: "Data Analyst",
-    company_name: "Independent",
+    company_name: "Freelance",
     iconBg: "#383E56",
     date: "July 2025 – Feb 2026",
     points: [
