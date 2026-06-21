@@ -34,26 +34,45 @@ export const technologies = [
 // ─── EXPERIENCES ────────────────────────────────────────────
 export const experiences = [
   {
-    title: "Full Stack Developer Intern",
-    company_name: "ExcelR Solutions",
+    title: "Software Engineer",
+    company_name: "Pronterra",
     iconBg: "#383E56",
-    date: "Jun 2024 – Aug 2024",
+    date: "March 2026 – Present",
+    points: [
+      "Developing and maintaining software solutions at Pronterra.",
+    ],
+  },
+  {
+    title: "Freelancer",
+    company_name: "Freelance",
+    iconBg: "#E6DEDD",
+    date: "2024 – Present",
+    points: [
+      "Delivering high-quality freelance projects across web development and data analytics.",
+      "Collaborating with diverse clients to gather requirements and deliver custom solutions.",
+    ],
+  },
+  {
+    title: "Data Analyst",
+    company_name: "Independent",
+    iconBg: "#383E56",
+    date: "July 2025 – Feb 2026",
+    points: [
+      "Analyzed complex datasets using Pandas, NumPy, and SQL to derive actionable business insights.",
+      "Developed interactive dashboards in PowerBI to visualize key performance indicators.",
+      "Built machine learning models to predict trends and optimize data-driven decision making.",
+    ],
+  },
+  {
+    title: "Full Stack Developer Intern",
+    company_name: "ExcelR",
+    iconBg: "#E6DEDD",
+    date: "Dec 2024 – Jun 2025",
     points: [
       "Developed and maintained full-stack web applications using React.js and Node.js.",
       "Collaborated with cross-functional teams to ship features on tight deadlines.",
       "Integrated REST APIs and optimized SQL/NoSQL database queries for performance.",
       "Participated in code reviews and contributed to team best practices.",
-    ],
-  },
-  {
-    title: "Data Analyst",
-    company_name: "Freelance",
-    iconBg: "#E6DEDD",
-    date: "2023 – Present",
-    points: [
-      "Analyzed complex datasets using Pandas, NumPy, and SQL to derive actionable business insights.",
-      "Developed interactive dashboards in PowerBI to visualize key performance indicators.",
-      "Built machine learning models to predict trends and optimize data-driven decision making.",
     ],
   },
 ];
