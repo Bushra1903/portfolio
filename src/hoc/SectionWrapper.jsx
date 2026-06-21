@@ -8,7 +8,7 @@ const SectionWrapper = (Component, idName) =>
         variants={staggerContainer()}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.25 }}
+        viewport={{ once: true, amount: "some" }}
         className="sm:px-16 px-6 sm:py-16 py-10 max-w-7xl mx-auto relative z-0 bg-transparent"
       >
         <span className="hash-span" id={idName}>&nbsp;</span>
