@@ -58,9 +58,9 @@ const getRoleIcon = (title = "", accent) => {
 /* ─── Experiences data ─── */
 const allExperiences = [
   {
-    title: "Software Engineer Intern",
-    company_name: "Pronttera",
-    date: "Jan 2025 – Present",
+    title: "Software Engineer",
+    company_name: "Pronterra",
+    date: "March 2026 – Present",
     accent: "#a78bfa",
     accentMid: "#c4b5fd",
     points: [
@@ -73,24 +73,9 @@ const allExperiences = [
     stats: [{ label: "Perf Boost", value: "35%" }, { label: "Test Coverage", value: "85%+" }],
   },
   {
-    title: "Full Stack Developer Intern",
-    company_name: "ExcelR Solutions",
-    date: "Jun 2024 – Dec 2024",
-    accent: "#22d3ee",
-    accentMid: "#67e8f9",
-    points: [
-      "Built full-stack web applications using the MERN stack for real client projects.",
-      "Designed and implemented a role-based authentication system with JWT and bcrypt.",
-      "Created dynamic dashboards and data visualization components consumed by 500+ end users.",
-      "Optimized MongoDB queries and introduced indexing strategies that reduced API response times by 40%.",
-      "Mentored junior trainees and documented internal development processes and API schemas.",
-    ],
-    stats: [{ label: "API Speedup", value: "40%" }, { label: "End Users", value: "500+" }],
-  },
-  {
-    title: "Freelance Web Developer",
-    company_name: "Self-Employed",
-    date: "Jan 2024 – May 2024",
+    title: "Freelance Developer",
+    company_name: "Freelance",
+    date: "2024 – Present",
     accent: "#34d399",
     accentMid: "#6ee7b7",
     points: [
@@ -104,8 +89,8 @@ const allExperiences = [
   },
   {
     title: "Data Analyst",
-    company_name: "Freelance",
-    date: "2023 – Present",
+    company_name: "Independent",
+    date: "July 2025 – Feb 2026",
     accent: "#f472b6",
     accentMid: "#fbcfe8",
     points: [
@@ -114,6 +99,21 @@ const allExperiences = [
       "Built machine learning models to predict trends and optimize data-driven decision making.",
     ],
     stats: [{ label: "Dashboards", value: "10+" }, { label: "Data Processed", value: "5M+ Rows" }],
+  },
+  {
+    title: "Full Stack Developer Intern",
+    company_name: "ExcelR",
+    date: "Dec 2024 – Jun 2025",
+    accent: "#22d3ee",
+    accentMid: "#67e8f9",
+    points: [
+      "Built full-stack web applications using the MERN stack for real client projects.",
+      "Designed and implemented a role-based authentication system with JWT and bcrypt.",
+      "Created dynamic dashboards and data visualization components consumed by 500+ end users.",
+      "Optimized MongoDB queries and introduced indexing strategies that reduced API response times by 40%.",
+      "Mentored junior trainees and documented internal development processes and API schemas.",
+    ],
+    stats: [{ label: "API Speedup", value: "40%" }, { label: "End Users", value: "500+" }],
   },
 ];
 
